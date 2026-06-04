@@ -94,7 +94,7 @@
     "spectron": "15.0.0",
     "ts-node": "10.1.0",
     "typescript": "~4.2.0",
-    "wait-on": "5.0.1",
+    "wait-on": "9.0.10",
     "webdriver-manager": "12.1.8"
   },
   "engines": {
